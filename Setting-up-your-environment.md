@@ -56,4 +56,24 @@ sudo apt install gfortran
 
 and you should be set.
 
+### **Make sure it works**
+
+Now that you have installed `gfortran`, let us make sure it works properly. Create a new file named `hello.f90` for your first `Fortran` program. Open it with your favorite text editor and copy the following lines
+
+```fortran
+program hello
+    print *, "Hello World!"
+end program hello
+```
+
+Save it and open a new terminal. Type the following command to compile your code
+
+```bash
+$> gfortran hello.f90 -o hello && ./hello
+```
+
+If everything works correctly, you should see the text `Hellow World!` printed in your terminal. Congratulations, you've written, compiled and run your first `Fortran` program!
+
 ## **The Fortran Package Manager**
+
+The next bit you'll need for this project is the Fortran Package Manager `fpm`. As the name suggest, it is a package manager for `Fortran`. Think of it as `pip` in `Python`. Please refer to the [`fpm` GitHub repo](https://github.com/fortran-lang/fpm) for installation instructions.
