@@ -7,8 +7,8 @@ This repository contains the skeleton code for the scientific computing project 
     - [How we will proceed?](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
 
 - **En route for Navier-Stokes!**
-    - Week #1 - [Linear algebra warmup](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
-    - Week #2 - [Finite-differences warmup](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
+    - Week #1 - [Linear algebra warm-up](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
+    - Week #2 - [Finite-differences warm-up](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
     - **One-dimensional partial differential equations**
         - Week #3 - [The 1D steady heat equation](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
         - Week #4 - [The 1D unsteady heat equation](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
