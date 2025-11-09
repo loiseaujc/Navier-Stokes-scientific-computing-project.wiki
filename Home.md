@@ -3,7 +3,7 @@ This repository contains the skeleton code for the scientific computing project 
 - **Getting started**
     - [Setting up your environment](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Setting-up-your-environment)
     - [Choosing a text editor](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Choosing-a-text-editor)
-    - [First steps with Fortran](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
+    - [First steps with Fortran](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/First-steps-with-Fortran)
     - [How we will proceed?](https://github.com/loiseaujc/Navier-Stokes-scientific-computing-project/wiki/Scientific-Computing-Project-%E2%80%90-Incompressible-CFD/a6150431dd5df91da0bd1bce93ecdeb5cd7b4bea)
 
 - **En route for Navier-Stokes!**
